@@ -1188,3 +1188,4 @@ public class TestRewriteValve extends TomcatBaseTest {
             Assert.assertTrue(body, body.contains("REQUEST-URI: /other"));
         }
     }
+}
